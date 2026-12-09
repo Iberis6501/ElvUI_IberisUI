@@ -22,7 +22,7 @@ The previously cumbersome installation has been **simplified**. It now installs 
 
 > 💡 Current build is based on **ElvUI 16.02**.
 >
-> ⚠️ Always **back up** your settings before applying any addon. ^^
+> ⚠️ Always **back up** your settings before applying any addon.
 
 &nbsp;
 
@@ -176,7 +176,7 @@ ElvUI and ElvUI_BenikUI are governed by their own licenses.
 
 **이베리스 UI** 공유해드리고 있는 **서약선**이라고 합니다.
 
-정말 오랜만에 업데이트해서 글 올립니다. ㅎㅎ
+정말 오랜만에 업데이트해서 글 올립니다.
 
 현재는 **20주년 불성기념서버** 에서만 플레이하고 있어서, 본섭과 클래식 서버 쪽은 오류 체크가 어렵습니다.
 
@@ -186,7 +186,7 @@ ElvUI and ElvUI_BenikUI are governed by their own licenses.
 
 > 💡 현재 버전은 **ElvUI 16.02** 기준입니다.
 >
-> ⚠️ 애드온 적용 전에는 **반드시 백업**하는 습관을 권장합니다. ^^
+> ⚠️ 애드온 적용 전에는 **반드시 백업**해 두세요.
 
 &nbsp;
 
